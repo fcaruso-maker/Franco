@@ -1,0 +1,37 @@
+[
+  {
+    "text": " Ciao,",
+    "startMs": 600,
+    "endMs": 1000,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " questo è un",
+    "startMs": 1000,
+    "endMs": 1800,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " video di prova.",
+    "startMs": 1800,
+    "endMs": 2800,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " Sostituisci queste",
+    "startMs": 2800,
+    "endMs": 3600,
+    "timestampMs": 2800,
+    "confidence": null
+  },
+  {
+    "text": " caption con la trascrizione reale.",
+    "startMs": 3600,
+    "endMs": 5000,
+    "timestampMs": 3600,
+    "confidence": null
+  }
+]
